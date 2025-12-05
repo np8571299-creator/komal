@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLA Official Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        /* HEADER */
+        header {
+            background: #003399;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header nav a {
+            color: yellow;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1535905748047-14b2415c37b1') center/cover;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .hero button {
+            padding: 10px 25px;
+            font-size: 16px;
+            background: #003399;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* SECTION */
+        .section {
+            padding: 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        /* CARDS */
+        .card-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: #e6e6ff;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+        }
+
+        /* CONTACT */
+        form input,
+        form textarea {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        form button {
+            background: #003399;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #003399;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Shri. MLA Name</h1>
+        <p>Constituency – District – State</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#news">News</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h2>Serving People With Dedication</h2>
+        <p>Working towards development, transparency & progress.</p>
+        <button onclick="showMessage()">Know More</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About the MLA</h2>
+        <p>
+            Shri. MLA Name is an elected representative from XYZ constituency.
+            With a strong vision for development, he has completed multiple
+            public welfare projects with transparency and dedication.
+        </p>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+        <h2>Development Work</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Road Development</h3>
+                <p>150 km roads constructed in 3 years.</p>
+            </div>
+
+            <div class="card">
+                <h3>Water Supply</h3>
+                <p>Drinking water project benefiting 40+ villages.</p>
+            </div>
+
+            <div class="card">
+                <h3>Education</h3>
+                <p>Renovation of 25 schools completed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="section">
+        <h2>Latest News</h2>
+
+        <p>✔ New community hall inaugurated</p>
+        <p>✔ Youth employment drive launched</p>
+        <p>✔ Free health camp for senior citizens</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+
+        <p>📞 Phone: +91 9876543210</p>
+        <p>📧 Email: mlaoffice@example.com</p>
+        <p>📍 Office: MLA Office, XYZ Constituency</p>
+
+        <form onsubmit="sendForm(event)">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 MLA Official Website | Designed by You</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function showMessage() {
+            alert("Thank you for visiting the MLA Website!");
+        }
+
+        function sendForm(event) {
+            event.preventDefault();
+            let name = document.getElementById('name').value;
+            alert("Thank you " + name + "! Your message has been sent.");
+        }
+    </script>
+
+</body>
+
+</html>
